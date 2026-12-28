@@ -69,8 +69,12 @@ install.bat --game-dir "D:\SteamLibrary\steamapps\common\Sun Haven"
 
 </details>
 
+## 이용 안내
+
+> **깡통 안에서만 써 줘! 깡통(kkangtong) 안에서는 수정 · 공유 자유, 언급해 주면 나깡이 기뻐함!**
+
 <details>
-<summary><b>이용 안내와 저작권</b></summary>
+<summary><b>저작권과 라이선스</b></summary>
 
 정품 게임이 필요한 비공식 팬 패치입니다. 원작의 상표와 게임 자료에 대한 권리는 Pixel Sprout Studios와 각 권리자에게 있습니다. 번역물은 비영리 한글패치 용도이며, 패치 도구와 문서의 이용 조건은 [라이선스](LICENSE)에 명시되어 있습니다.
 
