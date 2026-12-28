@@ -1,0 +1,57 @@
+MIT License (Applies to original plugin code, tools, and documentation in this repository)
+
+Copyright (c) 2026 Sun Haven Korean Patch Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+Scope & Third-Party Notices
+================================================================================
+
+1. License Scope & Original Game Disclaimer
+   - The MIT License above applies solely to the original BepInEx plugin source
+     code (`plugin/`), build/validation/installation tooling (`tools/`,
+     `install.bat`, `restore.bat`), and documentation authored for this project.
+   - Delta translation patch files (`translations/*.tsv`) are non-commercial
+     fan localization corrections intended exclusively for use with a legally
+     owned copy of "Sun Haven". Unchanged official Korean strings are omitted
+     and loaded directly from the user's own game installation at runtime.
+   - All rights to "Sun Haven", including its original assets, official
+     translations, trademarks, code, and story, belong to Pixel Sprout Studios
+     and their respective owners. No original game files, DLLs, asset bundles,
+     or raw English scripts are included in this repository or distribution.
+
+2. BepInEx 5.4.23.6 (x64) & UnityDoorstop 4.6.0 (winhttp.dll)
+   - BepInEx (BepInEx/core/BepInEx*.dll, v5.4.23.6,
+     https://github.com/BepInEx/BepInEx) and UnityDoorstop (winhttp.dll,
+     v4.6.0, https://github.com/NeighTools/UnityDoorstop) are distributed
+     unmodified under the GNU Lesser General Public License v2.1 (LGPL-2.1).
+     See `BepInEx_LICENSE.txt` for the full verbatim LGPL-2.1 license text.
+   - Bundled BepInEx core dependencies — HarmonyX (0Harmony*.dll,
+     HarmonyXInterop.dll), MonoMod (MonoMod.*.dll), and Mono.Cecil
+     (Mono.Cecil*.dll) — are distributed under the MIT License.
+
+3. Bundled Korean Fonts (SIL Open Font License 1.1)
+   - Galmuri11 v2.40.4 (Regular / Bold / Condensed):
+     Copyright (c) 2020-2025 Lee Minseo (quiple) — fonts/galmuri/OFL.txt
+   - NeoDunggeunmo Pro v1.020 (Regular):
+     Copyright (c) 2017-2022 Dalgona. — fonts/neodgm/LICENSE.txt
+   - Gowun Dodum & Gowun Batang v2.000 (Regular / Bold):
+     Copyright (c) 2021 Yanghee Ryu —
+     fonts/gowun/Gowun-Dodum/OFL.txt, fonts/gowun/Gowun-Batang/OFL.txt
