@@ -1,22 +1,22 @@
 <p align="center"><img src="guide/banner.png" width="100%" alt="선 헤이븐 한글패치"></p>
 
 <p align="center"><b>Sun Haven 비공식 한국어 패치</b><br>
-Windows 64비트 · Steam 빌드 <code>24721658</code> · v2.1.5</p>
+Windows 64비트 · Steam 빌드 <code>24721658</code> · v2.1.6</p>
 
-<p align="center"><a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/download/v2.1.5/sunhaven-ko-patch-v2.1.5.zip"><img src="guide/download.png" width="288" alt="한글패치 ZIP 받기"></a><br>
-<a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/tag/v2.1.5">v2.1.5 배포 안내와 파일 목록</a></p>
+<p align="center"><a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/download/v2.1.6/sunhaven-ko-patch-v2.1.6.zip"><img src="guide/download.png" width="288" alt="한글패치 ZIP 받기"></a><br>
+<a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/tag/v2.1.6">v2.1.6 배포 안내와 파일 목록</a></p>
 
 앤의 촛대와 골판지 침대 등 아이템 설명에 섞인 외국어를 한국어로 옮겼습니다. 주민과의 대화, 의뢰 조건, 스킬 효과도 다듬었습니다. 게임을 끄지 않고 대사만 크게 보거나 화면 색감을 바꿀 수 있습니다.
 
-**2.1.5에서 고친 글자 모양**<br>
-한글 메뉴의 외곽선을 영어 메뉴에 맞춰 더 굵고 어둡게 바꿨습니다. 베이지색 바탕과 금색 단추 위의 글자가 또렷해집니다. 대화 글자를 키워도 셋째 줄이 선택지에 가리거나 첫 줄이 상자 위로 넘지 않도록 고치고, 한 대사 안의 줄 간격을 고르게 맞췄습니다. 글꼴을 바꾼 뒤 퀘스트와 스킬 옆 단축키가 사라지던 문제도 고쳤습니다.
+**2.1.6에서 고친 곳**<br>
+제작 창의 찾기 칸에 ‘냄비’나 ‘나무판자’처럼 한글로 적어도 물건이 나옵니다. 영어로도 그대로 찾습니다. 옷 설명에 ‘상자’로 나오던 말은 ‘상의’로 고쳤습니다. 대화 글자를 키워도 긴 이름이 이름표의 보석을 덮지 않고, 낱말이 줄 끝에서 덜 갈라집니다. 설치할 때 게임 폴더나 글꼴 번호를 잘못 넣으면 다시 묻고, 설정 창은 작은 화면에서도 잘리지 않습니다.
 
 **2.1.2에서 새로 번역한 곳**<br>
 메인 메뉴의 패치 노트 그림을 누르면 게임 버전 **3.1, 3.0, 2.5, 2.0**의 변경 사항을 처음부터 끝까지 한국어로 읽을 수 있습니다. **설정 → 조작 설정**의 동작 이름과 키 지정 안내, 제작진의 역할, 아이템 사용법과 여러 알림도 번역했습니다.
 
 ## <img src="guide/sprout.png" width="36" alt=""> 처음 설치하기
 
-1. 게임을 완전히 종료한 뒤 **한글패치 받기**를 누릅니다. 받을 파일은 `sunhaven-ko-patch-v2.1.5.zip`입니다.
+1. 게임을 완전히 종료한 뒤 **한글패치 받기**를 누릅니다. 받을 파일은 `sunhaven-ko-patch-v2.1.6.zip`입니다.
 2. 새 폴더에 **압축을 모두 풀고** `install.bat`을 더블클릭합니다. Python을 따로 설치할 필요가 없습니다.
 3. Steam에서 게임을 열고 **Options → Language → Korean**을 고릅니다. 이미 한국어라면 바로 시작합니다.
 
@@ -51,7 +51,7 @@ Windows 64비트 · Steam 빌드 <code>24721658</code> · v2.1.5</p>
 <details>
 <summary><b>게임 폴더를 찾지 못하거나 빌드가 다를 때</b></summary>
 
-Steam 라이브러리에서 Sun Haven의 **관리 → 로컬 파일 탐색**으로 폴더를 확인합니다. 패치 폴더에서 명령 프롬프트를 열고, 아래 예시의 경로를 실제 게임 폴더로 바꿔 실행합니다.
+설치 창이 게임 폴더를 물으면 Steam 라이브러리에서 Sun Haven의 **관리 → 로컬 파일 보기**를 누르고, 열린 폴더의 주소를 붙여 넣습니다. 폴더를 직접 지정하려면 패치 폴더에서 명령 프롬프트를 열고, 아래 예시의 경로를 실제 게임 폴더로 바꿔 실행합니다.
 
 ```bat
 install.bat --game-dir "D:\SteamLibrary\steamapps\common\Sun Haven"
