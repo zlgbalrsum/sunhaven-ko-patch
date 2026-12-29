@@ -1,22 +1,22 @@
 <p align="center"><img src="guide/banner.png" width="100%" alt="선 헤이븐 한글패치"></p>
 
 <p align="center"><b>Sun Haven 비공식 한국어 패치</b><br>
-Windows 64비트 · Steam 빌드 <code>24721658</code> · v2.1.3</p>
+Windows 64비트 · Steam 빌드 <code>24721658</code> · v2.1.4</p>
 
-<p align="center"><a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/download/v2.1.3/sunhaven-ko-patch-v2.1.3.zip"><img src="guide/download.png" width="288" alt="한글패치 ZIP 받기"></a><br>
-<a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/tag/v2.1.3">v2.1.3 배포 안내와 파일 목록</a></p>
+<p align="center"><a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/download/v2.1.4/sunhaven-ko-patch-v2.1.4.zip"><img src="guide/download.png" width="288" alt="한글패치 ZIP 받기"></a><br>
+<a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/tag/v2.1.4">v2.1.4 배포 안내와 파일 목록</a></p>
 
 앤의 촛대와 골판지 침대 등 아이템 설명에 섞인 외국어를 한국어로 옮겼습니다. 주민과의 대화, 의뢰 조건, 스킬 효과도 다듬었습니다. 게임을 끄지 않고 대사만 크게 보거나 화면 색감을 바꿀 수 있습니다.
 
-**2.1.3에서 고친 F5 조절판**<br>
-손잡이를 잡기만 해도 색감 보정이 켜지거나 음량과 글자 색이 바뀌던 문제를 고쳤습니다. 손잡이 가장자리를 잡아도 처음 값에서 움직인 만큼만 바뀝니다. 막대의 빈 곳을 누르면 그 위치로 바로 이동합니다.
+**2.1.4에서 고친 F5 조절판**<br>
+**원래 색**을 고르고 강도가 이미 100%일 때 휠을 올리거나 오른쪽 방향키 또는 **End**를 눌러도 색감 보정이 켜지지 않습니다. 강도를 99%로 내리면 보정이 켜집니다. 효과음 탭이 있을 때도 키보드 이동 순서를 그대로 유지하면서 반복 계산을 줄였습니다.
 
 **2.1.2에서 새로 번역한 곳**<br>
 메인 메뉴의 패치 노트 그림을 누르면 게임 버전 **3.1, 3.0, 2.5, 2.0**의 변경 사항을 처음부터 끝까지 한국어로 읽을 수 있습니다. **설정 → 조작 설정**의 동작 이름과 키 지정 안내, 제작진의 역할, 아이템 사용법과 여러 알림도 번역했습니다.
 
 ## <img src="guide/sprout.png" width="36" alt=""> 처음 설치하기
 
-1. 게임을 완전히 종료한 뒤 **한글패치 받기**를 누릅니다. 받을 파일은 `sunhaven-ko-patch-v2.1.3.zip`입니다.
+1. 게임을 완전히 종료한 뒤 **한글패치 받기**를 누릅니다. 받을 파일은 `sunhaven-ko-patch-v2.1.4.zip`입니다.
 2. 새 폴더에 **압축을 모두 풀고** `install.bat`을 더블클릭합니다. Python을 따로 설치할 필요가 없습니다.
 3. Steam에서 게임을 열고 **Options → Language → Korean**을 고릅니다. 이미 한국어라면 바로 시작합니다.
 
