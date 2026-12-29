@@ -1,19 +1,22 @@
 <p align="center"><img src="guide/banner.png" width="100%" alt="선 헤이븐 한글패치"></p>
 
 <p align="center"><b>Sun Haven 비공식 한국어 패치</b><br>
-Windows 64비트 · Steam 빌드 <code>24721658</code> · v2.1.2</p>
+Windows 64비트 · Steam 빌드 <code>24721658</code> · v2.1.3</p>
 
-<p align="center"><a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/download/v2.1.2/sunhaven-ko-patch-v2.1.2.zip"><img src="guide/download.png" width="288" alt="한글패치 ZIP 받기"></a><br>
-<a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/tag/v2.1.2">v2.1.2 배포 안내와 파일 목록</a></p>
+<p align="center"><a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/download/v2.1.3/sunhaven-ko-patch-v2.1.3.zip"><img src="guide/download.png" width="288" alt="한글패치 ZIP 받기"></a><br>
+<a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/tag/v2.1.3">v2.1.3 배포 안내와 파일 목록</a></p>
 
 앤의 촛대와 골판지 침대 등 아이템 설명에 섞인 외국어를 한국어로 옮겼습니다. 주민과의 대화, 의뢰 조건, 스킬 효과도 다듬었습니다. 게임을 끄지 않고 대사만 크게 보거나 화면 색감을 바꿀 수 있습니다.
+
+**2.1.3에서 고친 F5 조절판**<br>
+손잡이를 잡기만 해도 색감 보정이 켜지거나 음량과 글자 색이 바뀌던 문제를 고쳤습니다. 손잡이 가장자리를 잡아도 처음 값에서 움직인 만큼만 바뀝니다. 막대의 빈 곳을 누르면 그 위치로 바로 이동합니다.
 
 **2.1.2에서 새로 번역한 곳**<br>
 메인 메뉴의 패치 노트 그림을 누르면 게임 버전 **3.1, 3.0, 2.5, 2.0**의 변경 사항을 처음부터 끝까지 한국어로 읽을 수 있습니다. **설정 → 조작 설정**의 동작 이름과 키 지정 안내, 제작진의 역할, 아이템 사용법과 여러 알림도 번역했습니다.
 
 ## <img src="guide/sprout.png" width="36" alt=""> 처음 설치하기
 
-1. 게임을 완전히 종료한 뒤 **한글패치 받기**를 누릅니다. 받을 파일은 `sunhaven-ko-patch-v2.1.2.zip`입니다.
+1. 게임을 완전히 종료한 뒤 **한글패치 받기**를 누릅니다. 받을 파일은 `sunhaven-ko-patch-v2.1.3.zip`입니다.
 2. 새 폴더에 **압축을 모두 풀고** `install.bat`을 더블클릭합니다. Python을 따로 설치할 필요가 없습니다.
 3. Steam에서 게임을 열고 **Options → Language → Korean**을 고릅니다. 이미 한국어라면 바로 시작합니다.
 
@@ -68,7 +71,9 @@ install.bat --game-dir "D:\SteamLibrary\steamapps\common\Sun Haven"
 <details>
 <summary><b>업데이트와 원상 복구</b></summary>
 
-게임을 끈 다음 새 ZIP을 별도 폴더에 풀고 새 `install.bat`을 실행합니다. 제거할 때는 `restore.bat`을 실행합니다. 설치 후에 수정한 파일은 게임 폴더의 `SunHavenKoreanPatch-Recovered`에 따로 보관됩니다. 설치 기록이나 백업에 오류가 뜨면 BepInEx 폴더와 백업을 그대로 둡니다.
+게임을 끈 다음 새 ZIP을 별도 폴더에 풀고 새 `install.bat`을 실행합니다. 기존 설정을 유지하려면 글꼴을 따로 지정하지 않습니다. 설정을 바꿀 때는 새 폴더의 `SunHavenSettings.exe`를 엽니다.
+
+제거할 때는 `restore.bat`을 실행합니다. 설치 후에 수정한 파일은 게임 폴더의 `SunHavenKoreanPatch-Recovered`에 따로 보관됩니다. 설치 기록이나 백업에 오류가 뜨면 BepInEx 폴더와 백업을 그대로 둡니다.
 
 </details>
 
