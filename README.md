@@ -1,12 +1,15 @@
 <p align="center"><img src="guide/banner.png" width="100%" alt="선 헤이븐 한글패치"></p>
 
 <p align="center"><b>Sun Haven 비공식 한국어 패치</b><br>
-Windows 64비트 · Steam 빌드 <code>24721658</code> · v2.1.6</p>
+Windows 64비트 · Steam 빌드 <code>24721658</code> · v2.1.7</p>
 
-<p align="center"><a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/download/v2.1.6/sunhaven-ko-patch-v2.1.6.zip"><img src="guide/download.png" width="288" alt="한글패치 ZIP 받기"></a><br>
-<a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/tag/v2.1.6">v2.1.6 배포 안내와 파일 목록</a></p>
+<p align="center"><a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/download/v2.1.7/sunhaven-ko-patch-v2.1.7.zip"><img src="guide/download.png" width="288" alt="한글패치 ZIP 받기"></a><br>
+<a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/tag/v2.1.7">v2.1.7 배포 안내와 파일 목록</a></p>
 
-앤의 촛대와 골판지 침대 등 아이템 설명에 섞인 외국어를 한국어로 옮겼습니다. 주민과의 대화, 의뢰 조건, 스킬 효과도 다듬었습니다. 게임을 끄지 않고 대사만 크게 보거나 화면 색감을 바꿀 수 있습니다.
+제작 창에서 한국어로 물건을 찾고, 게임을 켠 채 대사 크기와 색감을 바꿀 수 있습니다. 이미 설정한 글꼴과 크기는 업데이트 후에도 유지됩니다.
+
+**2.1.7에서 고친 곳**<br>
+엘리시아의 수락과 거절 대사가 뒤바뀌던 문제를 고쳤습니다. 앤의 가발, 아기 곰 인형, 우편함처럼 의뢰와 제작 창에서 다르게 부르던 물건의 이름을 맞췄습니다. 선술집 영업시간과 약속 장소, 의뢰에 필요한 수량도 실제 조건에 맞게 다듬었습니다.
 
 **2.1.6에서 고친 곳**<br>
 제작 창의 찾기 칸에 ‘냄비’나 ‘나무판자’처럼 한글로 적어도 물건이 나옵니다. 영어로도 그대로 찾습니다. 옷 설명에 ‘상자’로 나오던 말은 ‘상의’로 고쳤습니다. 대화 글자를 키워도 긴 이름이 이름표의 보석을 덮지 않고, 낱말이 줄 끝에서 덜 갈라집니다. 설치할 때 게임 폴더나 글꼴 번호를 잘못 넣으면 다시 묻고, 설정 창은 작은 화면에서도 잘리지 않습니다.
@@ -16,7 +19,7 @@ Windows 64비트 · Steam 빌드 <code>24721658</code> · v2.1.6</p>
 
 ## <img src="guide/sprout.png" width="36" alt=""> 처음 설치하기
 
-1. 게임을 완전히 종료한 뒤 **한글패치 받기**를 누릅니다. 받을 파일은 `sunhaven-ko-patch-v2.1.6.zip`입니다.
+1. 게임을 완전히 종료한 뒤 **한글패치 받기**를 누릅니다. 받을 파일은 `sunhaven-ko-patch-v2.1.7.zip`입니다.
 2. 새 폴더에 **압축을 모두 풀고** `install.bat`을 더블클릭합니다. Python을 따로 설치할 필요가 없습니다.
 3. Steam에서 게임을 열고 **Options → Language → Korean**을 고릅니다. 이미 한국어라면 바로 시작합니다.
 
