@@ -1,12 +1,17 @@
 <p align="center"><img src="guide/banner.png" width="100%" alt="선 헤이븐 한글패치"></p>
 
 <p align="center"><b>Sun Haven 비공식 한국어 패치</b><br>
-Windows 64비트 · Steam 빌드 <code>24721658</code> · v2.1.7</p>
+Windows 64비트 · Steam 빌드 <code>24721658</code> · v2.1.8</p>
 
-<p align="center"><a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/download/v2.1.7/sunhaven-ko-patch-v2.1.7.zip"><img src="guide/download.png" width="288" alt="한글패치 ZIP 받기"></a><br>
-<a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/tag/v2.1.7">v2.1.7 배포 안내와 파일 목록</a></p>
+<p align="center"><a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/download/v2.1.8/sunhaven-ko-patch-v2.1.8.zip"><img src="guide/download.png" width="288" alt="한글패치 ZIP 받기"></a><br>
+<a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/tag/v2.1.8">v2.1.8 배포 안내와 파일 목록</a></p>
 
 제작 창에서 한국어로 물건을 찾고, 게임을 켠 채 대사 크기와 색감을 바꿀 수 있습니다. 이미 설정한 글꼴과 크기는 업데이트 후에도 유지됩니다.
+
+**2.1.8에서 고친 곳**<br>
+미용실에서 조사할 때 나오는 독백과 기념비의 글을 번역했습니다. ‘훈련용 사과’처럼 보고할 곳이 있는 의뢰에는 ‘북쪽 병영에서 로자에게 보고하기’처럼 장소와 인물이 함께 나옵니다.
+
+외곽선을 조절한 뒤 기본값이나 취소를 눌러도 일부 글자의 테두리만 다르게 보이던 문제를 고쳤습니다. 지도 지명, 편지 추신, 선물 반응, 물약과 장비의 효과 설명도 보완했습니다.
 
 **2.1.7에서 고친 곳**<br>
 엘리시아의 수락과 거절 대사가 뒤바뀌던 문제를 고쳤습니다. 앤의 가발, 아기 곰 인형, 우편함처럼 의뢰와 제작 창에서 다르게 부르던 물건의 이름을 맞췄습니다. 선술집 영업시간과 약속 장소, 의뢰에 필요한 수량도 실제 조건에 맞게 다듬었습니다.
@@ -19,7 +24,7 @@ Windows 64비트 · Steam 빌드 <code>24721658</code> · v2.1.7</p>
 
 ## <img src="guide/sprout.png" width="36" alt=""> 처음 설치하기
 
-1. 게임을 완전히 종료한 뒤 **한글패치 받기**를 누릅니다. 받을 파일은 `sunhaven-ko-patch-v2.1.7.zip`입니다.
+1. 게임을 완전히 종료한 뒤 **한글패치 받기**를 누릅니다. 받을 파일은 `sunhaven-ko-patch-v2.1.8.zip`입니다.
 2. 새 폴더에 **압축을 모두 풀고** `install.bat`을 더블클릭합니다. Python을 따로 설치할 필요가 없습니다.
 3. Steam에서 게임을 열고 **Options → Language → Korean**을 고릅니다. 이미 한국어라면 바로 시작합니다.
 
