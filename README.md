@@ -1,12 +1,15 @@
 <p align="center"><img src="guide/banner.png" width="100%" alt="선 헤이븐 한글패치"></p>
 
 <p align="center"><b>Sun Haven 비공식 한국어 패치</b><br>
-Windows 64비트 · Steam 빌드 <code>24721658</code> · v2.1.10</p>
+Windows 64비트 · Steam 빌드 <code>24721658</code> · v2.1.11</p>
 
-<p align="center"><a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/download/v2.1.10/sunhaven-ko-patch-v2.1.10.zip"><img src="guide/download.png" width="288" alt="한글패치 ZIP 받기"></a><br>
-<a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/tag/v2.1.10">v2.1.10 배포 안내와 파일 목록</a></p>
+<p align="center"><a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/download/v2.1.11/sunhaven-ko-patch-v2.1.11.zip"><img src="guide/download.png" width="288" alt="한글패치 ZIP 받기"></a><br>
+<a href="https://github.com/zlgbalrsum/sunhaven-ko-patch/releases/tag/v2.1.11">v2.1.11 배포 안내와 파일 목록</a></p>
 
 제작 창에서 한국어로 물건을 찾고, 게임을 켠 채 대사 크기와 색감을 바꿀 수 있습니다. 이미 설정한 글꼴과 크기는 업데이트 후에도 유지됩니다.
+
+**2.1.11에서 고친 곳**<br>
+대사와 물건 설명, 퀘스트 글 460여 곳을 원문과 다시 대조해 뜻이 다르거나 어색한 곳을 고쳤습니다. 봉제 인형, 결혼반지, 커세어 의상처럼 섞여 있던 이름을 하나로 맞추고, 카니발의 팸과 음식 설명에 남은 영어를 한글로 바꿨습니다. 2.1.10에서 길어진 게임 켜는 시간도 다시 줄였습니다.
 
 **2.1.10에서 고친 곳**<br>
 퀘스트 할 일, 책, 조사 글, 화면 안내에 영어로 남아 있던 글 1,369곳을 한글로 바꿨습니다. 이미 받아 둔 퀘스트에도 바로 적용됩니다. 키 안내를 한 문장으로 다듬고 가게·장소·작업대 이름을 하나로 맞췄습니다. 새로 번역한 글이 많아 게임을 켤 때 3초쯤 더 걸릴 수 있습니다.
@@ -30,7 +33,7 @@ Windows 64비트 · Steam 빌드 <code>24721658</code> · v2.1.10</p>
 
 ## <img src="guide/sprout.png" width="36" alt=""> 처음 설치하기
 
-1. 게임을 완전히 종료한 뒤 **한글패치 받기**를 누릅니다. 받을 파일은 `sunhaven-ko-patch-v2.1.10.zip`입니다.
+1. 게임을 완전히 종료한 뒤 **한글패치 받기**를 누릅니다. 받을 파일은 `sunhaven-ko-patch-v2.1.11.zip`입니다.
 2. 새 폴더에 **압축을 모두 풀고** `install.bat`을 더블클릭합니다. Python을 따로 설치할 필요가 없습니다.
 3. Steam에서 게임을 열고 **Options → Language → Korean**을 고릅니다. 이미 한국어라면 바로 시작합니다.
 
